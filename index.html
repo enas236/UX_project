@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The UX Review</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div class="nav_container">
+        <input type="checkbox" id="menu-check" hidden>
+
+        <div class="navBar">
+            <div class="logo">
+                <a href="#">
+                    <span class="logo1">The UX</span>
+                    <span class="logo2"> Review</span>
+                </a>
+            </div>
+
+            <div class="navBar_links">
+                <a href="#home">HOME</a>
+                <a href="#articles">LATEST ARTICLES</a>
+                <a href="#authors">AUTHORS</a>
+                <a href="#community">COMMUNITY</a>
+            </div>
+
+            <button class="desktop_subscribe">SUBSCRIBE NOW</button>
+
+            <label for="menu-check" class="menu_toggle">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+        </div>
+
+        <div class="sidebar">
+            <div class="sidebar_header">
+                <h3>MENU</h3>
+                <label for="menu-check" class="close_btn">
+                    <i class="fa-solid fa-xmark"></i>
+                </label>
+            </div>
+
+            <div class="sidebar_links">
+                <a href="#home">HOME</a>
+                <a href="#articles">LATEST ARTICLES</a>
+                <a href="#authors">AUTHORS</a>
+                <a href="#community">COMMUNITY</a>
+            </div>
+
+            <button class="mobile_subscribe">🚀 SUBSCRIBE NOW</button>
+        </div>
+
+        <label for="menu-check" class="overlay"></label>
+    </div>
+
+    <!-- HERO SECTION -->
+    <div class="hero" id="home">
+        <div class="hero_section">
+            <span class="trend font_bold">🔥 TRENDING NOW</span>
+
+            <h2>
+                BRUTAL <br>
+                <span class="text_red">THOUGHTS</span><br>
+                <span class="text_blue">BOLD IDEAS</span>
+            </h2>
+
+            <p>
+                Raw, unfiltered content about tech, design, and culture.
+                No sugar-coating, just pure truth that hits different.
+            </p>
+
+            <div class="buttons">
+                <button class="hero_black_button">
+                    <i class="fa-solid fa-rocket"></i> START READING
+                </button>
+
+                <button class="hero_white_button">
+                    <i class="fa-solid fa-play"></i> WATCH INTRO
+                </button>
+            </div>
+        </div>
+
+        <div class="image">
+            <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/e7c75b833c-f09fa794a4e1fbd04b1e.png" alt="cover">
+            <span class="image_text">FEATURED</span>
+        </div>
+
+        <div class="shape"></div>
+    </div>
+
+    <!-- MAIN LAYOUT -->
+    <div class="main_layout" id="articles">
+
+        <div class="articles_section">
+            <div class="latest_articles_header">
+                <h3>LATEST ARTICLES</h3>
+                <span class="fresh_badge">🔥 FRESH CONTENT</span>
+            </div>
+
+            <div class="articles_container">
+                <div class="article_card">
+                    <div class="article_image">
+                        <img src="images/imgi_2_user-engagement-2-DFdiyblT.jpg" alt="Why Your Website Needs More Edge">
+                        <span class="badge_status red">NEW</span>
+                        <span class="category_tag yellow">TECH</span>
+                    </div>
+                    <div class="article_content">
+                        <h3 class="article_title">Why Your Website Needs More Edge</h3>
+                        <p class="article_desc">Exploring the psychological impact of bold, unapologetic design choices on user engagement and brand perception in the digital age.</p>
+                        <div class="article_footer">
+                            <span><i class="fa-solid fa-user"></i> BY ALEX BRUTAL</span>
+                            <span><i class="fa-solid fa-calendar"></i> JAN 8, 2025</span>
+                            <span><i class="fa-solid fa-clock"></i> 5 MIN READ</span>
+                            <span class="likes"><i class="fa-solid fa-heart"></i> 127</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article_card">
+                    <div class="article_image">
+                        <img src="images/imgi_3_guide-to-typography-CNuK3VDW.webp" alt="Typography That Screams">
+                        <span class="badge_status blue">HOT</span>
+                        <span class="category_tag green">DESIGN</span>
+                    </div>
+                    <div class="article_content">
+                        <h3 class="article_title">Typography That Screams</h3>
+                        <p class="article_desc">How to choose and implement bold typography that commands attention without sacrificing readability or user experience.</p>
+                        <div class="article_footer">
+                            <span><i class="fa-solid fa-user"></i> BY ARNOLD REEVE</span>
+                            <span><i class="fa-solid fa-calendar"></i> JAN 6, 2025</span>
+                            <span><i class="fa-solid fa-clock"></i> 7 MIN READ</span>
+                            <span class="likes"><i class="fa-solid fa-heart"></i> 89</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article_card">
+                    <div class="article_image">
+                        <img src="images/imgi_4_anti-instagram-Bn9b8TEi.jpg" alt="The Anti-Instagram Movement">
+                        <span class="badge_status purple">VIRAL</span>
+                        <span class="category_tag pink">CULTURE</span>
+                    </div>
+                    <div class="article_content">
+                        <h3 class="article_title">The Anti-Instagram Movement</h3>
+                        <p class="article_desc">Young creators are abandoning polished feeds for raw, authentic content that celebrates imperfection and real human connection.</p>
+                        <div class="article_footer">
+                            <span><i class="fa-solid fa-user"></i> BY MIKE EDGE</span>
+                            <span><i class="fa-solid fa-calendar"></i> JAN 4, 2025</span>
+                            <span><i class="fa-solid fa-clock"></i> 4 MIN READ</span>
+                            <span class="likes"><i class="fa-solid fa-heart"></i> 203</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="load_more_wrapper">
+                <button class="load_more_btn">+ LOAD MORE ARTICLES</button>
+            </div>
+        </div>
+
+        <div class="right_sidebar">
+            <div class="sidebar_box trending_box">
+                <h3 class="sidebar_title">TRENDING NOW</h3>
+                <ul class="trending_list">
+                    <li>
+                        <span class="rank_num text_red">01</span>
+                        <div class="t_info">
+                            <h4>The Death of Minimalism</h4>
+                            <p>12.5K reads • <span class="t_tag">Trending</span></p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="rank_num text_blue">02</span>
+                        <div class="t_info">
+                            <h4>Chaos as a Design System</h4>
+                            <p>8.2K reads • <span class="t_tag">Rising</span></p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="rank_num text_purple">03</span>
+                        <div class="t_info">
+                            <h4>Digital Rebellion</h4>
+                            <p>6.7K reads • <span class="t_tag">Hot</span></p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sidebar_box category_box">
+                <h3 class="sidebar_title">CATEGORIES</h3>
+                <ul class="cat_list">
+                    <li class="cat_item yellow">TECH (24)</li>
+                    <li class="cat_item green">DESIGN (18)</li>
+                    <li class="cat_item pink">CULTURE (15)</li>
+                    <li class="cat_item blue">OPINION (12)</li>
+                    <li class="cat_item purple">TUTORIALS (9)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- AUTHORS -->
+    <div class="authors_section" id="authors">
+        <div class="authors_header">
+            <h2>MEET THE AUTHORS</h2>
+            <p>The rebels behind the brutal truth</p>
+            <div class="header_line"></div>
+        </div>
+
+        <div class="authors_container">
+            <div class="author_card">
+                <div class="card_yellow">
+                    <div class="badge">FOUNDER</div>
+                    <div class="author_image">
+                        <img src="images/imgi_5_avatar-2.jpg" alt="author">
+                    </div>
+                    <h3 class="author_name">Alex Brutal</h3>
+                    <span class="highlight">Tech Critic & Design Rebel</span>
+                    <div class="author_bio">
+                        Destroying conventional wisdom one article at a time. 10+ years fighting the good fight against boring design and corporate BS.
+                    </div>
+                    <div class="author_social">
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="author_card">
+                <div class="card_blue">
+                    <div class="badge blue">LEAD</div>
+                    <div class="author_image">
+                        <img src="images/imgi_6_avatar-2-CwUcGkzI.jpg" alt="author">
+                    </div>
+                    <h3 class="author_name">Arnold Reeve</h3>
+                    <span class="highlight">UX Anarchist & Visual Provocateur</span>
+                    <div class="author_bio">
+                        Challenging design norms and creating chaos that actually works. Former corporate designer turned rebel with a cause.
+                    </div>
+                    <div class="author_social">
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="author_card">
+                <div class="card_pink">
+                    <div class="badge pink">VIRAL</div>
+                    <div class="author_image">
+                        <img src="images/imgi_9_avatar-5-CDQD_dyw.jpg" alt="author">
+                    </div>
+                    <h3 class="author_name">Mike Edge</h3>
+                    <span class="highlight">Cultural Critic & Trend Destroyer</span>
+                    <div class="author_bio">
+                        Dissecting digital culture and exposing the truth behind viral trends. No filter, just facts that cut through the noise.
+                    </div>
+                    <div class="author_social">
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COMMUNITY -->
+    <div class="community" id="community">
+        <div class="community_header">
+            <h3>JOIN THE REBELLION</h3>
+            <p>Where rebels gather to change the digital world</p>
+        </div>
+
+        <div class="community_container">
+            <div class="community_content">
+                <h4 class="community_title">BECOME PART OF SOMETHING BIGGER</h4>
+
+                <p class="community_description">
+                    Join thousands of designers, developers, and digital rebels who are tired of the same old boring content. Our community is where raw ideas meet bold execution and real change happens.
+                </p>
+
+                <div class="feature_item">
+                    <div class="feature_icon red">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <span>Weekly brutal insights newsletter with exclusive content</span>
+                </div>
+
+                <div class="feature_item">
+                    <div class="feature_icon feature_blue">
+                        <i class="fa-brands fa-discord"></i>
+                    </div>
+                    <span>Exclusive community Discord access for real-time discussions</span>
+                </div>
+
+                <div class="feature_item">
+                    <div class="feature_icon feature_purple">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span>Early access to new articles before they go public</span>
+                </div>
+
+                <div class="feature_item">
+                    <div class="feature_icon feature_green">
+                        <i class="fa-solid fa-pen"></i>
+                    </div>
+                    <span>Submit your own brutal takes and get featured</span>
+                </div>
+
+                <div class="community_button">
+                    <button class="community_black_button">
+                        <i class="fa-solid fa-rocket"></i> JOIN NOW - IT'S FREE
+                    </button>
+                </div>
+            </div>
+
+            <div class="testimonials_section">
+                <h5 class="testimonials_title">WHAT REBELS ARE SAYING</h5>
+
+                <div class="testimonials_container">
+                    <div class="testimonial_card red_soft">
+                        <p class="testimonial_text">
+                            "Finally, a blog that tells it like it is. No corporate BS,
+                            just pure truth about what's really happening in tech. This is
+                            the wake-up call our industry needed."
+                        </p>
+                        <div class="testimonial_user">
+                            <img src="images/imgi_7_avatar-8.jpg" alt="user">
+                            <div>
+                                <div class="user_name">Mark T.</div>
+                                <div class="user_role">Senior Designer at Meta</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial_card blue_soft">
+                        <p class="testimonial_text">
+                            "The UX Review changed how I think about design. It's raw,
+                            honest, and exactly what our industry needs. Every article
+                            challenges my assumptions."
+                        </p>
+                        <div class="testimonial_user">
+                            <img src="images/imgi_6_avatar-2-CwUcGkzI.jpg" alt="user">
+                            <div>
+                                <div class="user_name">Alex M.</div>
+                                <div class="user_role">Lead Developer at Stripe</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial_card purple_soft">
+                        <p class="testimonial_text">
+                            "The most authentic voice in digital culture. Every article
+                            challenges my assumptions and makes me think differently about
+                            the work I do."
+                        </p>
+                        <div class="testimonial_user">
+                            <img src="images/imgi_9_avatar-5-CDQD_dyw.jpg" alt="user">
+                            <div>
+                                <div class="user_name">James K.</div>
+                                <div class="user_role">Creative Director at Adobe</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="brand-header">
+                        <div class="brand-icon">
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <h1 class="brand-title">THE UX REVIEW</h1>
+                    </div>
+
+                    <p class="brand-description">
+                        Raw, unfiltered thoughts on tech, design, and digital culture.
+                        No compromise, no corporate speak, just brutal truth that matters.
+                    </p>
+                </div>
+
+                <div class="footer-categories">
+                    <h4 class="footer-heading">CATEGORIES</h4>
+                    <ul class="category-list">
+                        <li><a href="#">TECH</a></li>
+                        <li><a href="#">DESIGN</a></li>
+                        <li><a href="#">CULTURE</a></li>
+                        <li><a href="#">OPINION</a></li>
+                        <li><a href="#">TUTORIALS</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4 class="footer-heading">NEWSLETTER</h4>
+                    <p class="newsletter-text">
+                        Get brutal insights delivered weekly. No spam, just truth that cuts through the noise.
+                    </p>
+
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="YOUR EMAIL ADDRESS" class="newsletter-input">
+                        <button class="newsletter-button">SUBSCRIBE</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2025 The UX Review. ALL RIGHTS RESERVED. STAY BRUTAL.</p>
+                <div class="footer-links">
+                    <a href="#">PRIVACY POLICY</a>
+                    <a href="#">TERMS OF USE</a>
+                    <a href="#">COOKIE POLICY</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
